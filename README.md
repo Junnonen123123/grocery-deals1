@@ -17,3 +17,5 @@ npm run dev
 - Mock-data tiedostossa `data/deals.json`
 - Hakukentta ja suodatus kaupan ja kategorian mukaan
 - Responsiivinen, mobile-first korttinakyma
+
+test
